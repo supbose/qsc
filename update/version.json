@@ -1,10 +1,10 @@
 {
-  "versionCode": 10733,
-  "versionName": "1.7.33",
-  "downloadUrl": "app-1.7.33.apk",
-  "changelog": "文档: 新增 APK 多线程下载改造方案（待实施） (docs/多线程下载方案.md)\n文档: 整理 GitHub 更新产物同步完整步骤 (docs/GitHub更新产物同步.md)\n构建: 重出 qup AAR 覆盖 libs 并核 md5，方案文档标记已实施 (app/libs/qup-release.aar, docs/多线程下载方案.md)\n构建: 注入 APK 下载线程数参数并接入 UpdateConfig\n构建: 发版后同步 version.json 与 APK 到 GitHub update/",
+  "versionCode": 10734,
+  "versionName": "1.7.34",
+  "downloadUrl": "app-1.7.34.apk",
+  "changelog": "文档: 参数配置参考补全库侧参数与全量示例 (docs/参数配置参考.md)\n文档: 参数配置参考补全为全参数清单（36 项速查表 + 脚本/CI 配置） (docs/参数配置参考.md)\n文档: 新增参数配置参考文档 (docs/参数配置参考.md)\n构建: isForceUpdate/autoUpdate 支持 key.yml 配置 (docs/参数配置参考.md, scripts/package_release.py)\n构建: QSC_UPDATE_ENABLE_FORCE 支持 key.yml 裸名配置 (docs/参数配置参考.md, gradle.properties.example, scripts/package_release.py)",
   "isForceUpdate": false,
-  "fileSha256": "b0638d2a66f8567608bc2349e8b7c905afd1a8a816ff00b4c5ce3bf325243b28",
+  "fileSha256": "7067fc2a8d346010803e9b7b44f771be8e582095e1d7088dfd9cc8d4ac80db11",
   "fileSize": 12811535,
-  "autoUpdate": false
+  "autoUpdate": true
 }
