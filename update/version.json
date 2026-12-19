@@ -1,10 +1,10 @@
 {
-  "versionCode": 10734,
-  "versionName": "1.7.34",
-  "downloadUrl": "app-1.7.34.apk",
-  "changelog": "文档: 参数配置参考补全库侧参数与全量示例 (docs/参数配置参考.md)\n文档: 参数配置参考补全为全参数清单（36 项速查表 + 脚本/CI 配置） (docs/参数配置参考.md)\n文档: 新增参数配置参考文档 (docs/参数配置参考.md)\n构建: isForceUpdate/autoUpdate 支持 key.yml 配置 (docs/参数配置参考.md, scripts/package_release.py)\n构建: QSC_UPDATE_ENABLE_FORCE 支持 key.yml 裸名配置 (docs/参数配置参考.md, gradle.properties.example, scripts/package_release.py)",
+  "versionCode": 10735,
+  "versionName": "1.7.35",
+  "downloadUrl": "app-1.7.35.apk",
+  "changelog": "新增: 升级抽屉图标长按 3 秒切换备用下载源（隐藏入口） (app/build.gradle.kts, app/src/main/java/com/qingshu/securitycenter/ui/update/AltDownloadSource.kt, app/src/main/java/com/qingshu/securitycenter/ui/update/UpdateDrawer.kt, app/src/main/java/com/qingshu/securitycenter/ui/update/UpdateViewModel.kt, app/src/main/res/values-en/strings.xml, app/src/main/res/values/strings.xml, app/src/test/java/com/qingshu/securitycenter/ui/update/AltDownloadSourceTest.kt, docs/参数配置参考.md, gradle.properties, gradle.properties.example, scripts/package_release.py)\n修复: 备用下载源支持无后缀网盘直链 (app/src/main/java/com/qingshu/securitycenter/ui/update/AltDownloadSource.kt, app/src/test/java/com/qingshu/securitycenter/ui/update/AltDownloadSourceTest.kt, docs/参数配置参考.md)\n文档: 同步备用源判定规则注释\n文档: 新增 APK 断点续传评估方案（待用户拍板，代码未改） (docs/断点续传方案.md)\n构建: 注入 QSC_DOWNLOAD_ENABLE_RESUME + 更新 AAR 与文档 (app/build.gradle.kts, app/libs/qup-release.aar, app/src/main/java/com/qingshu/securitycenter/ValidatorApp.kt, app/src/main/java/com/qingshu/securitycenter/ui/settings/ConfigViewerScreen.kt, app/src/main/res/values-en/strings.xml, app/src/main/res/values/strings.xml, docs/参数配置参考.md, docs/断点续传方案.md, gradle.properties, gradle.properties.example)",
   "isForceUpdate": false,
-  "fileSha256": "7067fc2a8d346010803e9b7b44f771be8e582095e1d7088dfd9cc8d4ac80db11",
-  "fileSize": 12811535,
+  "fileSha256": "b0c814c890286ae9e9e893327553106831ec3f7b7a493e827270c5548acfa8b0",
+  "fileSize": 12813031,
   "autoUpdate": true
 }
