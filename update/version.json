@@ -1,10 +1,10 @@
 {
-  "versionCode": 10735,
-  "versionName": "1.7.35",
-  "downloadUrl": "app-1.7.35.apk",
-  "changelog": "新增: 升级抽屉图标长按 3 秒切换备用下载源（隐藏入口） (app/build.gradle.kts, app/src/main/java/com/qingshu/securitycenter/ui/update/AltDownloadSource.kt, app/src/main/java/com/qingshu/securitycenter/ui/update/UpdateDrawer.kt, app/src/main/java/com/qingshu/securitycenter/ui/update/UpdateViewModel.kt, app/src/main/res/values-en/strings.xml, app/src/main/res/values/strings.xml, app/src/test/java/com/qingshu/securitycenter/ui/update/AltDownloadSourceTest.kt, docs/参数配置参考.md, gradle.properties, gradle.properties.example, scripts/package_release.py)\n修复: 备用下载源支持无后缀网盘直链 (app/src/main/java/com/qingshu/securitycenter/ui/update/AltDownloadSource.kt, app/src/test/java/com/qingshu/securitycenter/ui/update/AltDownloadSourceTest.kt, docs/参数配置参考.md)\n文档: 同步备用源判定规则注释\n文档: 新增 APK 断点续传评估方案（待用户拍板，代码未改） (docs/断点续传方案.md)\n构建: 注入 QSC_DOWNLOAD_ENABLE_RESUME + 更新 AAR 与文档 (app/build.gradle.kts, app/libs/qup-release.aar, app/src/main/java/com/qingshu/securitycenter/ValidatorApp.kt, app/src/main/java/com/qingshu/securitycenter/ui/settings/ConfigViewerScreen.kt, app/src/main/res/values-en/strings.xml, app/src/main/res/values/strings.xml, docs/参数配置参考.md, docs/断点续传方案.md, gradle.properties, gradle.properties.example)",
+  "versionCode": 10736,
+  "versionName": "1.7.36",
+  "downloadUrl": "app-1.7.36.apk",
+  "changelog": "测试: 覆盖网盘中文路径百分号编码的备用直链",
   "isForceUpdate": false,
-  "fileSha256": "b0c814c890286ae9e9e893327553106831ec3f7b7a493e827270c5548acfa8b0",
-  "fileSize": 12813031,
+  "fileSha256": "629e86a8abd8e14b560a22d511e71ac57ff5b074c4c8c5fb2d517df13962740e",
+  "fileSize": 12813027,
   "autoUpdate": true
 }
