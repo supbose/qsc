@@ -1,10 +1,10 @@
 {
-  "versionCode": 10732,
-  "versionName": "1.7.32",
-  "downloadUrl": "app-1.7.32.apk",
-  "changelog": "新增: 令牌操作对话框支持复用已有标签\n新增: 令牌支持自定义显示名（卡片大字别名+小字原名）\n修复: MANUAL 表补全为权威许可事实源，根治缓存缺失导致的误报\n修复: 头像配色统一走应用主题源 + 登录/注册密码显隐补无障碍标签\n优化: 收敛启动期Keystore开销与表单重复计算，删除令牌加二次确认\n重构: BackupSecrets 切自管 Keystore，全面移除 security-crypto\n构建: 启用 i18n 漏翻守门（MissingTranslation 提升为 lintVital fatal）",
+  "versionCode": 10733,
+  "versionName": "1.7.33",
+  "downloadUrl": "app-1.7.33.apk",
+  "changelog": "文档: 新增 APK 多线程下载改造方案（待实施） (docs/多线程下载方案.md)\n文档: 整理 GitHub 更新产物同步完整步骤 (docs/GitHub更新产物同步.md)\n构建: 重出 qup AAR 覆盖 libs 并核 md5，方案文档标记已实施 (app/libs/qup-release.aar, docs/多线程下载方案.md)\n构建: 注入 APK 下载线程数参数并接入 UpdateConfig\n构建: 发版后同步 version.json 与 APK 到 GitHub update/",
   "isForceUpdate": false,
-  "fileSha256": "1c0f31dbc8b5404552b28d3848f2374c1fa8995ed2ae5d4cdc165e9a730e3ee3",
+  "fileSha256": "b0638d2a66f8567608bc2349e8b7c905afd1a8a816ff00b4c5ce3bf325243b28",
   "fileSize": 12811535,
   "autoUpdate": false
 }
