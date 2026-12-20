@@ -1,10 +1,10 @@
 {
-  "versionCode": 10736,
-  "versionName": "1.7.36",
-  "downloadUrl": "app-1.7.36.apk",
-  "changelog": "测试: 覆盖网盘中文路径百分号编码的备用直链",
+  "versionCode": 10737,
+  "versionName": "1.7.37",
+  "downloadUrl": "app-1.7.37.apk",
+  "changelog": "新增: 令牌卡片改为点按编辑、长按复制\n新增: 头像图标库扩充至 65 个品牌\n新增: 头像图标新增 Google/Microsoft/Amazon 品牌图标\n新增: 令牌头像支持图标（自动匹配 GitHub/Gitee + 手动选择）\n新增: 令牌头像图标 icon 字段全链路（DB v6 + 备份 + 读写）\n新增: 令牌头像首字与配色跟随自定义名\n新增: 改名卡片改为三行布局，有值才显示不占位\n新增: 改名卡片小字显示原名称与账号，保持两行布局\n新增: 配置查看页每项显示参数键名并补全遗漏项\n新增: 配置查看页补齐全部构建参数显示 (app/build.gradle.kts, app/src/main/java/com/qingshu/securitycenter/ui/settings/ConfigViewerScreen.kt, app/src/main/res/values-en/strings.xml, app/src/main/res/values/strings.xml, docs/参数配置参考.md)\n…等共 34 项更新",
   "isForceUpdate": false,
-  "fileSha256": "629e86a8abd8e14b560a22d511e71ac57ff5b074c4c8c5fb2d517df13962740e",
-  "fileSize": 12813027,
+  "fileSha256": "b04e1a439ee18a6ee101d4bd0726d7808f9b30325c856760c452e3f2c846aa7d",
+  "fileSize": 13047707,
   "autoUpdate": true
 }
